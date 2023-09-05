@@ -1,6 +1,6 @@
 ## FAQ
 
-- **The pairing process with my controller (Apple Home, Google Home, Alexa, etc) is failing. What can I do?**
+- #### **The pairing process with my controller (Apple Home, Google Home, Alexa, etc) is failing. What can I do?**
 
   This can happen for many reasons:
   
@@ -10,6 +10,6 @@
   - You can also start Node-RED with the log level set to `info` or `trace` to enable the debug logging in the CLI, it should display something useful to debug your issue. Feel free to open an issue on this repository with the full logs.
 
 
-- **A device that was paired is now showing up as not paired**
+- #### **A device that was paired is now showing up as not paired**
 
   If you added a new standalone device or aggregator after an existing one was paired, the pairing information may got mixed due to a bug between node-red-matter and matter.js, we suggest, for now, to only use a single controller node and attach aggregated devices to it.
