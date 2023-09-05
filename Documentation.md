@@ -4,7 +4,7 @@
 
   This can happen for many reasons:
   
-  - Uou can try deleting the Matter server node from Node-RED and create a new one, this will let you start from scratch.  
+  - You can try deleting the Matter server node from Node-RED and create a new one, this will let you start from scratch.  
   - Make sure your router supports IPv6 and has it enabled.
   - If possible, try to pair a "real" Matter device to sort out any issues with your environment.
   - You can also start Node-RED with the log level set to `info` or `trace` to enable the debug logging in the CLI, it should display something useful to debug your issue. Feel free to open an issue on this repository with the full logs.
