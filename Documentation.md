@@ -13,3 +13,7 @@
 - #### **A device that was paired is now showing up as not paired**
 
   If you added a new standalone device or aggregator after an existing one was paired, the pairing information may got mixed due to a bug between node-red-matter and matter.js, we suggest, for now, to only use a single controller node and attach aggregated devices to it.
+
+- #### **Alexa won't pair**
+
+  Make sure the Node-RED Matter controller is using port 5540 (the first controller will use it automatically), Alexa won't listen on any other port.
