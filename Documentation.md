@@ -16,4 +16,4 @@
 
 - #### **Alexa won't pair**
 
-  Make sure the Node-RED Matter controller is using port 5540 (the first controller will use it automatically), Alexa won't listen on any other port.
+  Make sure the Node-RED Matter controller is using port 5540, you can set it in the node configuration, Alexa won't listen on any other port.
