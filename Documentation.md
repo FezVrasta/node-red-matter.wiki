@@ -17,3 +17,8 @@
 - #### **Alexa won't pair**
 
   Make sure the Node-RED Matter controller is using port 5540, you can set it in the node configuration, Alexa won't listen on any other port.
+
+
+- #### **I can't pair multiple devices to Alexa**
+
+  Alexa only listens to port 5540, this means you must use a bridge, with multiple devices attached to it, this way you will only pair the bridge to Alexa and the devices will automatically appear. Alternatively, you will need to expose Node-RED from multiple hots/ips so that each device can have its own dedicated IP.
